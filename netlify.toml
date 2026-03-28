@@ -1,0 +1,5 @@
+[build]
+  publish = "out"
+  command = "./netlify.sh"
+
+#git remote add origin https://github.com/org-id/register.git &&
