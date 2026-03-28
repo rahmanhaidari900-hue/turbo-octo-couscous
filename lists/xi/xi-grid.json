@@ -1,0 +1,54 @@
+{
+    "links": {
+        "wikipedia": "",
+        "opencorporates": ""
+    },
+    "sector": [
+        "education",
+        "research"
+    ],
+    "url": "https://www.grid.ac/",
+    "name": {
+        "en": "Global Research Identifiers Database",
+        "local": ""
+    },
+    "coverage": ["XI"],
+    "code": "XI-GRID",
+    "formerPrefixes": [],
+    "confirmed": true,
+    "data": {
+        "features": [
+            "contact_address",
+            "website",
+            "akas"
+        ],
+        "dataAccessDetails": "",
+        "licenseDetails": "The dataset is accessible under Creative Commons Attribution 4.0 International licence. API access is a premium service.",
+        "licenseStatus": "open_license",
+        "availability": [
+            "bulk",
+            "api"
+        ]
+    },
+    "deprecated": true,
+    "structure": [],
+    "description": {
+        "en": "The Global Research Identifiers Database previously assigned unique identifiers to research institutions. It has been deprecated in favour of https://org-id.guide/list/XI-ROR and should no longer be used.\n\nIt recorded information on the nature of the research organisation, covering companies, education establishments, healthcare, non-profits, government and other entity types. \n\nGRID also recorded parent-child relationships between entities, related relationships and cross-linkages to a range of other identifier sources."
+    },
+    "meta": {
+        "lastUpdated": "2025-01-15",
+        "source": "Desk research"
+    },
+    "access": {
+        "languages": [
+            "en"
+        ],
+        "exampleIdentifiers": "grid.17063.33, grid.419696.5, grid.1957.a",
+        "onlineAccessDetails": "Previous releases of the GRID database are available to download up until September 2021.",
+        "publicDatabase": "https://www.grid.ac",
+        "availableOnline": true,
+        "guidanceOnLocatingIds": ""
+    },
+    "subnationalCoverage": [],
+    "listType": "third_party"
+}

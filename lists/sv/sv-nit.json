@@ -1,0 +1,49 @@
+{
+  "name": {
+    "en": "Tax Identification Number (El Salvador)",
+    "local": "Numero de Identificacion Tributaria (El Salvador)"
+  },
+  "url": "https://www.mh.gob.sv/",
+  "description": {
+    "en": "The NIT is required for all organisations, including businesses and NGOs.\n\nThe first step is online pre-registration (likely via the portal: https://creaempresa.cnr.gob.sv), then in person with the Dirección General de Impuestos Internos (DGII) del Ministerio de Hacienda.\n\nNIT numbers are 14 digits long (all numerical - e.g. 0614-241287-102-5). The first section (4 digits) is a municipality code, the second section of 6 digits is the date the organisation was established (or date of birth in case of a natural person). The third 3-digit section is a running number. The last digit is a verification digit."
+  },
+  "coverage": [
+    "SV"
+  ],
+  "subnationalCoverage": [],
+  "structure": [
+    "charity",
+    "company"
+  ],
+  "sector": [],
+  "code": "SV-NIT",
+  "confirmed": true,
+  "deprecated": false,
+  "listType": "secondary",
+  "access": {
+    "availableOnline": false,
+    "onlineAccessDetails": "",
+    "publicDatabase": "",
+    "guidanceOnLocatingIds": "Ask the organisation for their NIT.",
+    "exampleIdentifiers": "0614-030915-112-5",
+    "languages": []
+  },
+  "data": {
+    "availability": [
+      "data_not_available"
+    ],
+    "dataAccessDetails": "",
+    "features": [],
+    "licenseStatus": "no_license",
+    "licenseDetails": ""
+  },
+  "meta": {
+    "source": "Government website, original research",
+    "lastUpdated": "2025-07-25"
+  },
+  "links": {
+    "opencorporates": "",
+    "wikipedia": "https://es.wikipedia.org/wiki/Identificaci%C3%B3n_tributaria"
+  },
+  "formerPrefixes": []
+}
