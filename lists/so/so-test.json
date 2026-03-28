@@ -1,0 +1,10 @@
+{
+  "name": {
+    "en": "TEST",
+    "local": "test"
+  },
+  "url": "test.com",
+  "description": {
+    "en": "this is a test list - not to be deployed. this is a test list - not to be deployed. this is a test list - not to be deployed. "
+  }
+}
