@@ -1,0 +1,52 @@
+{
+    "links": {
+        "wikipedia": "",
+        "opencorporates": ""
+    },
+    "sector": [],
+    "url": "http://novascotia.ca/sns/access/business/registry-joint-stock-companies.asp",
+    "name": {
+        "en": "Nova Scotia Registry of Joint Stock Companies ",
+        "local": " Registre des soci\u00e9t\u00e9s de capitaux"
+    },
+    "coverage": [
+        "CA"
+    ],
+    "code": "CA_NS-NVS_NVE",
+    "formerPrefixes": [],
+    "confirmed": true,
+    "data": {
+        "features": [],
+        "dataAccessDetails": "",
+        "licenseDetails": "",
+        "licenseStatus": "closed_license",
+        "availability": []
+    },
+    "deprecated": false,
+    "structure": [
+        "company",
+        "charity"
+    ],
+    "description": {
+        "en": "Find business or non-profit information on file for the province of Nova Scotia with the Registry of Joint Stock Companies. This includes official names, addresses, registration dates, names and addresses of recognized agents, and names of partners, directors and officers.\n\nThis list entry was originally imported from the Open Corporates Jurisdiction List."
+    },
+    "meta": {
+        "lastUpdated": "2025-02-04",
+        "source": "Desk research"
+    },
+    "access": {
+        "languages": [
+            "en",
+            "fr"
+        ],
+        "exampleIdentifiers": "1542067, 3276546",
+        "onlineAccessDetails": "Organisations can be searched by name on this webpage: https://rjsc.novascotia.ca/ \n\n The registration number is given in the search results, in the column headed 'Number'.",
+        "publicDatabase": "https://rjsc.novascotia.ca/",
+        "availableOnline": true,
+        "guidanceOnLocatingIds": ""
+    },
+    "subnationalCoverage": [
+        "CA-NS"
+    ],
+    "listType": "primary"
+}

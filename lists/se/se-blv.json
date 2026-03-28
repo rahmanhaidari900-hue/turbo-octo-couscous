@@ -1,0 +1,54 @@
+{
+  "name": {
+    "en": "Bolagsverket ",
+    "local": " Swedish Companies Registration Office"
+  },
+  "url": "http://www.bolagsverket.se/",
+  "description": {
+    "en": "This code was previously used for the Swedish Companies Registration Office's (Bolagsverket) organisation references. It has been deprecated in favour of https://org-id.guide/list/SE-ON and should no longer be used."
+  },
+  "coverage": [
+    "SE"
+  ],
+  "structure": [
+    "company"
+  ],
+  "sector": [
+    "education"
+  ],
+  "code": "SE-BLV",
+  "confirmed": true,
+  "deprecated": true,
+  "listType": "primary",
+  "access": {
+    "availableOnline": false,
+    "onlineAccessDetails": "",
+    "publicDatabase": "",
+    "guidanceOnLocatingIds": "",
+    "exampleIdentifiers": "556698-6849, 769611-2163, 969698-3833",
+    "languages": [
+      "sv"
+    ]
+  },
+  "data": {
+    "availability": [],
+    "dataAccessDetails": "",
+    "features": [
+      "registration_number",
+      "status"
+    ],
+    "licenseStatus": "open_license",
+    "licenseDetails": "https://opencorporates.com/registers/249"
+  },
+  "meta": {
+    "source": "Desk research",
+    "lastUpdated": "2025-01-31"
+  },
+  "links": {
+    "opencorporates": "http://opencorporates.com/companies/se",
+    "wikipedia": ""
+  },
+  "formerPrefixes": [
+    ""
+  ]
+}
