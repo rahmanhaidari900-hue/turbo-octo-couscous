@@ -1,0 +1,53 @@
+{
+  "name": {
+    "en": "NGO Board, Ministry of Internal Affairs (Uganda)",
+    "local": ""
+  },
+  "url": "http://www.mia.go.ug/?page_id=62",
+  "description": {
+    "en": "This list is deprecated and should no longer be used. Refer to https://org-id.guide/list/UG-NGO instead. \n\n All NGOs wishing to operate in Uganda now register with the Ugandan National Bureau for NGOs (NGO Bureau), which is a semi-autonomous body under the Ministry of Internal Affairs. \n\n Previously, this registration was with the National 'NGO Board'."
+  },
+  "coverage": [
+    "UG"
+  ],
+  "subnationalCoverage": [],
+  "structure": [
+    "charity"
+  ],
+  "sector": [],
+  "code": "UG-NGB",
+  "confirmed": true,
+  "deprecated": true,
+  "listType": "secondary",
+  "access": {
+    "availableOnline": false,
+    "onlineAccessDetails": "",
+    "publicDatabase": "",
+    "guidanceOnLocatingIds": "",
+    "exampleIdentifiers": "5914-252, 63360",
+    "languages": [
+      "en"
+    ]
+  },
+  "data": {
+    "availability": [],
+    "dataAccessDetails": "",
+    "features": [
+      "registration_number",
+      "date_of_registration",
+      "expiry_date",
+      "status"
+    ],
+    "licenseStatus": "closed_license",
+    "licenseDetails": "https://opencorporates.com/registers/267"
+  },
+  "meta": {
+    "source": "",
+    "lastUpdated": "2025-03-10"
+  },
+  "links": {
+    "opencorporates": "http://opencorporates.com/companies/ug",
+    "wikipedia": ""
+  },
+  "formerPrefixes": []
+}

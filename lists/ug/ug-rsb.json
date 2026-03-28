@@ -1,0 +1,51 @@
+{
+    "links": {
+        "wikipedia": "",
+        "opencorporates": ""
+    },
+    "sector": [],
+    "url": "https://ursb.go.ug/",
+    "name": {
+        "en": "Uganda Registration Services Bureau (URSB)",
+        "local": ""
+    },
+    "coverage": [
+        "UG"
+    ],
+    "code": "UG-RSB",
+    "formerPrefixes": [],
+    "confirmed": true,
+    "data": {
+        "features": [
+            "date_of_registration",
+            "registration_number",
+            "status",
+            "expiry_date"
+        ],
+        "dataAccessDetails": "Users must complete Captcha puzzle in order to search",
+        "licenseDetails": "",
+        "licenseStatus": "no_license",
+        "availability": []
+    },
+    "deprecated": false,
+    "structure": [],
+    "description": {
+        "en": "Businesses and NGOs in Uganda register with the Registration Services Bureau and receive an identification number. This number can be used as an identifier. A publicly available database can be searched on the Bureau website."
+    },
+    "meta": {
+        "lastUpdated": "2025-01-31",
+        "source": "Desk research"
+    },
+    "access": {
+        "languages": [
+            "en"
+        ],
+        "exampleIdentifiers": "80010001803086 / BN-55471 , R1000000336259 , 80010003208981 / 101303A",
+        "onlineAccessDetails": "",
+        "publicDatabase": "https://brs.ursb.go.ug/brs/pro/bnr/searchname",
+        "availableOnline": true,
+        "guidanceOnLocatingIds": "Users can search organisations by name to find their identifier on the bureau website: https://brs.ursb.go.ug/brs/pro/bnr/searchname \n\nUsers must complete a Captcha puzzle in order to search. The identifiers will be under the column header 'Nr'.\n\nUsers should be aware that identifiers are not formed in a uniform manner, and use slashes and hyphens."
+    },
+    "subnationalCoverage": [],
+    "listType": "primary"
+}
