@@ -1,0 +1,51 @@
+{
+  "name": {
+    "en": "Legal, Financial and Administrative Services Agency (Sweden)",
+    "local": "Kammarkollegiet"
+  },
+  "url": "https://www.kammarkollegiet.se/",
+  "description": {
+    "en": "This code was previously used for the Swedish Legal, Financial and Administrative Services Agency's organisation references. It has been deprecated in favour of https://org-id.guide/list/SE-ON and should no longer be used."
+  },
+  "coverage": [
+    "SE"
+  ],
+  "subnationalCoverage": [],
+  "structure": [
+    "charity",
+    "unincorporated_body"
+  ],
+  "sector": [],
+  "code": "SE-KK",
+  "confirmed": true,
+  "deprecated": true,
+  "listType": "secondary",
+  "access": {
+    "availableOnline": false,
+    "onlineAccessDetails": "",
+    "publicDatabase": "",
+    "guidanceOnLocatingIds": "",
+    "exampleIdentifiers": "",
+    "languages": [
+      "se"
+    ]
+  },
+  "data": {
+    "availability": [
+      "data_not_available"
+    ],
+    "dataAccessDetails": "",
+    "features": [],
+    "licenseStatus": "no_license",
+    "licenseDetails": ""
+  },
+  "meta": {
+    "source": "IATI",
+    "lastUpdated": "2025-01-31"
+  },
+  "links": {
+    "opencorporates": "",
+    "wikipedia": ""
+  },
+  "formerPrefixes": []
+}

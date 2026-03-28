@@ -1,0 +1,48 @@
+{
+  "name": {
+    "en": "Authority for Civil Society Organizations (ACSO) - Ethiopia",
+    "local": ""
+  },
+  "url": "https://acso.gov.et/",
+  "description": {
+    "en": "The Authority for Civil Society Organizations, previously known as the Charities and Societies Agency (CSA), is a governmental body in Ethiopia responsible for registering, supporting, and monitoring civil society organizations (CSOs).\n\nMost charities and societies that operate in Ethiopia are required to register."
+  },
+  "coverage": [
+    "ET"
+  ],
+  "subnationalCoverage": [],
+  "structure": [
+    "charity"
+  ],
+  "sector": [],
+  "code": "ET-CSA",
+  "confirmed": true,
+  "deprecated": false,
+  "listType": "primary",
+  "access": {
+    "onlineAccessDetails": "",
+    "publicDatabase": "",
+    "guidanceOnLocatingIds": "",
+    "exampleIdentifiers": "1327, 0444",
+    "languages": [
+      "EN"
+    ]
+  },
+  "data": {
+    "availability": [
+      "data_not_available"
+    ],
+    "dataAccessDetails": "",
+    "features": [],
+    "licenseDetails": ""
+  },
+  "meta": {
+    "source": "Desk research",
+    "lastUpdated": "2025-07-25"
+  },
+  "links": {
+    "opencorporates": "",
+    "wikipedia": ""
+  },
+  "formerPrefixes": []
+}
